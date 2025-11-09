@@ -30,9 +30,9 @@ Open Swagger: http://127.0.0.1:8000/docs
 ## API Overview
 Auth
 
-POST /api/v1/auth/register – register user (role: user or admin)
+- POST /api/v1/auth/register – register user (role: user or admin)
 
-POST /api/v1/auth/login – login, receive JWT
+- POST /api/v1/auth/login – login, receive JWT
 
 After login, click Authorize in Swagger and paste:
 ``` bash
